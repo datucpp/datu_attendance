@@ -40,7 +40,7 @@ select{width:100%;padding:12px;border-radius:10px;border:1px solid #484848;backg
 'use strict';
 // For GitHub Pages, paste your deployed Apps Script /exec URL below.
 // When this file is served inside Apps Script, the built-in google.script.run is used.
-const API_URL = 'https://script.google.com/macros/s/AKfycbwTFtBr4tR9Ms5EI6I-y8-NgGL-nq9vc6FTgY2xUTW3ZkrdF_QKwJZDfZPctqlG2gufkQ/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbxPnw3XBsSQ5tyQafTnK7HLsZ-dOVOKVgxrHGEd-sybJD87PZv19EsKXp2MzB_zExonHg/exec';
 let selectedSession='MORNING_IN',students=[],scanner=null,scanning=false,busy=false,loading=false,lastScan='',lastScanAt=0;
 const el=id=>document.getElementById(id);
 function status(message,type){el('scanStatus').textContent=message;el('scanStatus').className='connection '+(type||'');}
